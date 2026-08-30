@@ -1,4 +1,4 @@
-Hey! I'm Daniel Huang, an incoming Freshman at Duke University looking forward to studying CS and Math! 
+Hey! I'm Daniel, a freshman at Duke University looking forward to studying CS and Math! 
 
 Feel free to reach out to me on:
 Discord: @rocket.yskm
